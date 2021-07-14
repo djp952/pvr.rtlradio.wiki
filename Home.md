@@ -1,1 +1,1 @@
-## zuki.pvrrtlradio
+## zuki.pvr.rtlradio
