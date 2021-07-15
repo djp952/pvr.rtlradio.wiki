@@ -5,7 +5,11 @@ Concept based on project [pvr.rtl.radiofm](https://github.com/AlwinEsch/pvr.rtl.
 FM Digital Signal Processing provided by [CuteSDR](https://sourceforge.net/projects/cutesdr) - Copyright (C)2010 Moe Wheatley   
 
 ### Features
-TODO
+* Tuning/playback of analog Wideband FM Radio Channels (87.5 MHz - 108.0 MHz)
+* Tuning/playback of analog NOAA/Weatheradio Canada/SARMEX Narrowband FM VHF Weather Radio Channels (162.400 MHz - 162.550 MHz)
+* RDS/RBDS RadioText decoding
+* RDS/RBDS RadioText+ decoding
+TODO - more?
 
 ### System Requirements
 TODO
