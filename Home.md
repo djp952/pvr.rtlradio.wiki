@@ -5,8 +5,8 @@ Concept based on project [pvr.rtl.radiofm](https://github.com/AlwinEsch/pvr.rtl.
 FM Digital Signal Processing provided by [CuteSDR](https://sourceforge.net/projects/cutesdr) - Copyright (C)2010 Moe Wheatley   
 
 ### Features
-* Playback of worldwide analog Wideband FM Radio Channels (87.5 MHz - 108.0 MHz)
-* Playback of analog **NOAA/Weatheradio Canada/SARMEX** Narrowband FM VHF Weather Radio Channels (162.400 MHz - 162.550 MHz)
+* Playback of worldwide analog wideband FM radio channels (87.5 MHz - 108.0 MHz)
+* Playback of **NOAA/Weatheradio Canada/SARMEX** analog narrowband FM/VHF weather radio channels (162.400 MHz - 162.550 MHz)
 * Radio Data System (RDS)/Radio Broadcast Data System (RBDS) **RadioText** decoding
 * Radio Data System (RDS)/Radio Broadcast Data System (RBDS) **RadioText+ (RT+)** decoding
 * Adjustable per-channel receiver gain and FFT signal meter functionality
