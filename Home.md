@@ -8,9 +8,9 @@ FM Digital Signal Processing provided by [CuteSDR](https://sourceforge.net/proje
 * Playback of worldwide analog wideband FM radio channels (87.5 MHz - 108.0 MHz)
 * Playback of **[NOAA (USA)](https://www.weather.gov/nwr&in_desc=NOAA+Weather+Radio/) / [Weatheradio (Canada)](https://www.canada.ca/en/environment-climate-change/services/weatheradio.html) / SARMEX (Mexico)** analog narrowband FM/VHF weather radio channels (162.400 MHz - 162.550 MHz)
 * Radio Data System (RDS) / Radio Broadcast Data System (RBDS) **RadioText** decoding
-* Radio Data System (RDS) / Radio Broadcast Data System (RBDS) **RadioText+ (RT+)** decoding
-* Radio Broadcast Data System (RBDS) Station callsign decoding (USA / Canada only)
-* Radio Broadcast Data System (RBDS) Nationally/Regionally-Linked Station callsign decoding (USA / Canada only)
+* RDS / RBDS **RadioText+ (RT+)** decoding
+* RBDS Station callsign decoding (USA / Canada only)
+* RBDS Nationally/Regionally-Linked Station callsign decoding (USA / Canada only)
 * Per-channel adjustable receiver gain and Fast Fourier Transform (FFT) signal meter functionality
    
 ### System Requirements
