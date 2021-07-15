@@ -9,7 +9,7 @@ FM Digital Signal Processing provided by [CuteSDR](https://sourceforge.net/proje
 * Playback of analog **NOAA/Weatheradio Canada/SARMEX** Narrowband FM VHF Weather Radio Channels (162.400 MHz - 162.550 MHz)
 * Radio Data System (RDS)/Radio Broadcast Data System (RBDS) **RadioText** decoding
 * Radio Data System (RDS)/Radio Broadcast Data System (RBDS) **RadioText+ (RT+)** decoding
-* Adjustable per-channel receiver gain and signal meter functionality
+* Adjustable per-channel receiver gain and FFT signal meter functionality
    
 ### System Requirements
 TODO
