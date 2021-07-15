@@ -17,7 +17,7 @@ Universal Windows (XBox), Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]]   
 
-**[[Installation Instructions|Installation on Kodi Matrix (19.x)]]**   
+**[[Installation Instructions|Installation Instructions]]**   
 **[[Downloads|Downloads for Kodi Matrix (19.x)]]**   
 
 ## Additional Documentation
