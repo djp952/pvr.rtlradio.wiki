@@ -13,7 +13,7 @@ FM Digital Signal Processing provided by [CuteSDR](https://sourceforge.net/proje
 * RBDS Nationally/Regionally-Linked Station callsign decoding (USA / Canada only)
 * Per-channel adjustable receiver gain and Fast Fourier Transform (FFT) signal meter functionality
 
-> <sup>1</sup> RBDS Stations that broadcast Traffic Message Channel (RDS-TMC) data may not provide callsign decoding
+> <sup>1</sup> RBDS Stations that also broadcast Traffic Message Channel (RDS-TMC) data will not provide callsign decoding
    
 ### System Requirements
 TODO
