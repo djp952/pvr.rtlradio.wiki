@@ -1,1 +1,0 @@
-TODO: This page needs to document how to configure the addon for use with a local USB RTL-SDR device or over RTL_TCP.  Need to go over Channel Settings and guidance as to how to set the Gain as well in here.
