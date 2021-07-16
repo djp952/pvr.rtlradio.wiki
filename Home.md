@@ -4,7 +4,7 @@ __zuki.pvr.rtlradio__ is an unofficial open source Kodi PVR client add-on design
 Concept based on project [pvr.rtl.radiofm](https://github.com/AlwinEsch/pvr.rtl.radiofm) - Copyright (C)2015-2018 Alwin Esch   
 FM Digital Signal Processing provided by [CuteSDR](https://sourceforge.net/projects/cutesdr) - Copyright (C)2010 Moe Wheatley   
    
-This project was developed and tested in coordination with Mr. Jason Yurkiw.
+This project was developed and tested in coordination with Jason Yurkiw.
 
 ### Features
 * Playback of worldwide analog wideband FM radio channels (87.5 MHz - 108.0 MHz)
