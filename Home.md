@@ -17,6 +17,14 @@ This project was developed and tested in coordination with Jason Yurkiw.
 
 > <sup>1</sup> RBDS Stations that also broadcast Traffic Message Channel (RDS-TMC) data will not provide callsign decoding
    
+### Compatible RTL-SDR devices
+   
+* Elonics E4000
+* Fitipower FC0012
+* Fitipower FC0013
+* FCI FC2580
+* Rafael Micro R82xx
+
 ### System Requirements
 TODO
    
