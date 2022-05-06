@@ -1,4 +1,4 @@
-**Build 8160 - v1.1.0 (2022.05.05)**
+**Build 8160 - v1.1.0 / v20.1.0 (2022.05.05)**
 * Update libusb dependency to v1.0.25
 * Update rtl-sdr dependency to 20220119
 * Update SQLite database engine to v3.38.3
@@ -14,6 +14,7 @@
 * (rtl_tcp) Fix garbled/corrupt output of attached RTL-SDR device information on Windows if driver has not been reconfigured with Zadig
     
 [1.1.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.rtlradio/releases/tag/matrix-1.1.0)  
+[20.1.0 for Kodi 20 "Nexus" platforms](https://github.com/djp952/pvr.rtlradio/releases/tag/nexus-20.1.0)  
    
 **Build 7865 - v1.0.0 (2021.07.14)**
 * Initial release 
